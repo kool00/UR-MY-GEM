@@ -273,7 +273,7 @@ function startHearts() {
   setInterval(() => {
     const heart = document.createElement('div');
     heart.classList.add('heart');
-    heart.innerHTML = '❤';
+    heart.innerHTML = '🥰';
     heart.style.left = Math.random() * 100 + 'vw';
     heart.style.fontSize = Math.random() * 20 + 10 + 'px';
     heart.style.animationDuration = 4 + Math.random() * 3 + 's';
